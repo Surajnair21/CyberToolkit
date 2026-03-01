@@ -1,6 +1,6 @@
 # 🔐 CipherKit — Cybersecurity Toolkit
 
-🌐 **Live Demo → [surajnair21.github.io/CyberToolkit](https://surajnair21.github.io/CyberToolkit/cipherkit.html)**
+🌐 **Live Demo → [surajnair21.github.io/CyberToolkit]((https://surajnair21.github.io/CyberToolkit/cybersec-toolkit.html))**
 
 A feature-rich, single-file cybersecurity toolkit that runs entirely in your browser. No server, no dependencies, no data leaves your device.
 
